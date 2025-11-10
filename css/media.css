@@ -1,0 +1,182 @@
+/* Большие экраны (1920px и больше) */
+@media screen and (min-width: 1920px) {
+    body {
+        max-width: 1400px;
+    }
+    
+    h1 {
+        font-size: 56px;
+    }
+    
+    .description {
+        font-size: 20px;
+    }
+    
+    .footer-logo {
+        width: 160px;
+        height: 50px;
+    }
+}
+
+/* Планшеты (1024px и меньше) */
+@media screen and (max-width: 1024px) {
+    body {
+        padding: 0 30px;
+    }
+    
+    h1 {
+        font-size: 42px;
+    }
+    
+    .content {
+        padding-right: 30px;
+    }
+    
+    .footer-logo {
+        width: 100px;
+        height: 35px;
+        margin: 0 10px 10px;
+    }
+}
+
+/* Планшеты (768px и меньше) */
+@media screen and (max-width: 768px) {
+    body {
+        padding: 0 20px;
+    }
+    
+    header {
+        padding: 15px 0;
+    }
+    
+    .nav {
+        display: none;
+    }
+    
+    .hamburger {
+        display: flex;
+    }
+    
+    main {
+        padding: 30px 0;
+        flex-direction: column;
+    }
+    
+    .content,
+    .illustration {
+        width: 100%;
+        padding-right: 0;
+        text-align: center;
+    }
+    
+    .content {
+        margin-bottom: 40px;
+    }
+    
+    h1 {
+        font-size: 36px;
+    }
+    
+    .description {
+        font-size: 16px;
+        margin: 0 auto 30px;
+    }
+    
+    .buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    .btn {
+        margin-right: 0;
+        width: 200px;
+    }
+    
+    .footer-logos {
+        text-align: center;
+    }
+    
+    .footer-logo {
+        width: 90px;
+        height: 30px;
+        margin: 0 8px 8px;
+    }
+}
+
+/* Мобильные устройства (480px и меньше) */
+@media screen and (max-width: 480px) {
+    body {
+        padding: 0 15px;
+    }
+    
+    header {
+        padding: 10px 0;
+    }
+    
+    .logo {
+        font-size: 24px;
+    }
+    
+    main {
+        padding: 20px 0;
+    }
+    
+    h1 {
+        font-size: 28px;
+        margin-bottom: 15px;
+    }
+    
+    .description {
+        font-size: 15px;
+        margin-bottom: 25px;
+    }
+    
+    .btn {
+        padding: 12px 25px;
+        font-size: 14px;
+        width: 180px;
+    }
+    
+    footer {
+        padding: 20px 0;
+        margin-top: 30px;
+    }
+    
+    .footer-logo {
+        width: 70px;
+        height: 25px;
+        margin: 0 5px 5px;
+    }
+}
+
+/* Очень маленькие экраны (340px и меньше) */
+@media screen and (max-width: 340px) {
+    body {
+        padding: 0 10px;
+    }
+    
+    .logo {
+        font-size: 22px;
+    }
+    
+    h1 {
+        font-size: 24px;
+    }
+    
+    .description {
+        font-size: 14px;
+    }
+    
+    .btn {
+        width: 160px;
+        padding: 10px 20px;
+    }
+    
+    .footer-logo {
+        width: 60px;
+        height: 20px;
+        margin: 0 3px 3px;
+    }
+}
